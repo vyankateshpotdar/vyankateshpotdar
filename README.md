@@ -21,7 +21,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.59f95d39a8.svg"><img src="assets/light/ticker.e74b660422.svg" width="100%" alt="$VYK ₹77.10 +2.66%. market closed. Closing bell: $VYK ₹77.10 ▲ +2.66%, fair value ₹85.15"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.367b624208.svg"><img src="assets/light/quote.fa9ff162d3.svg" width="100%" alt="$VYK at ₹77.10, +2.66% at last close, market closed. Fair value from commits: ₹85.15. Circuit band ₹67.60 to ₹82.60."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.0b10924d16.svg"><img src="assets/light/quote.529902be10.svg" width="100%" alt="$VYK at ₹77.10, +2.66% at last close, market closed. Fair value from commits: ₹85.15. Circuit band ₹67.60 to ₹82.60."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/chart.1bd9bb89f6.svg"><img src="assets/light/chart.31f298074d.svg" width="100%" alt="Daily candlestick chart of $VYK over 80 sessions from 17 Aug, with the fair value implied by commit activity. Last price 77.10."></picture></p>
 
@@ -32,7 +32,7 @@
 
 <p align="center"><sub>Buttons open a pre-filled issue. Hit <b>Create</b> to place your order.</sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.f637576116.svg"><img src="assets/light/book.218dbcb84d.svg" width="100%" alt="No shareholders yet. Market is closed. New orders go through at 09:15 IST on Tue 08 Dec."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.4b75301e6c.svg"><img src="assets/light/book.611b0c1435.svg" width="100%" alt="No shareholders yet. Market is closed. New orders go through at 09:15 IST on Wed 09 Dec."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.add09d2061.svg"><img src="assets/light/fundamentals.c7e48bad33.svg" width="100%" alt="Fundamentals from GitHub: 19 contributions in 30 days, 290 in a year, 0-day streak, 23 public repos, 0 stars, 3 followers, 4 merged PRs. Top languages: HTML, TypeScript, C++."></picture></p>
 
@@ -47,7 +47,7 @@
 <p>There's no server behind this. A GitHub Action runs at the open, at the close and whenever someone places an order, then redraws these images. Every trade is in <a href="data/market.json">data/market.json</a>.</p>
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.069ecf4b76.svg"><img src="assets/light/footer.c53d604014.svg" width="100%" alt="Just a game with fake money. Last updated 07 Dec 2026, 15:58 IST."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.cf589e0ed6.svg"><img src="assets/light/footer.9971d779c5.svg" width="100%" alt="Just a game with fake money. Last updated 08 Dec 2026, 16:12 IST."></picture></p>
 
 
 
