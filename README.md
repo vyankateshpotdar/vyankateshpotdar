@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/city.d19ae704e5.svg"><img src="assets/light/city.04d18b6727.svg" width="100%" alt="Commit City: a Bengaluru that grows with my GitHub contributions, 433 so far since 2023. It has 9 buildings, one for each of my public repos (BITCOIN-500, CPP-LAB-SEM-II, Room_Sensor, landingpage-web, Kaustubh-Borate-Portfolio and 4 more). Commit Soudha, the town hall, starts going up at 800 contributions. The Commit Metro train runs through it with my last 53 weeks, one coach per week and one window per day, lit for days I committed, and stops at Commit Street, where $VYK trades at ₹77.10. It's dawn in Bengaluru."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/city.7f6e643611.svg"><img src="assets/light/city.35084e1235.svg" width="100%" alt="Commit City: a Bengaluru that grows with my GitHub contributions, 433 so far since 2023. It has 9 buildings, one for each of my public repos (BITCOIN-500, CPP-LAB-SEM-II, Room_Sensor, landingpage-web, Kaustubh-Borate-Portfolio and 4 more). Commit Soudha, the town hall, starts going up at 800 contributions. The Commit Metro train runs through it with my last 53 weeks, one coach per week and one window per day, lit for days I committed, and stops at Commit Street, where $VYK trades at ₹77.10. It's day in Bengaluru."></picture></p>
 
 <p align="center"><sub>The sky follows the time in Bengaluru. Pick a time of day to see the city then.</sub><br>
 <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/dawn.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-dawn.c0781e5e99.svg"><img src="assets/light/light-dawn.6c489f0a15.svg" height="34" alt="See Commit City at dawn"></picture></a> <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/day.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-day.76f0d9d739.svg"><img src="assets/light/light-day.ba0bb15de2.svg" height="34" alt="See Commit City at day"></picture></a> <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/dusk.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-dusk.b32a862c01.svg"><img src="assets/light/light-dusk.1ed723678d.svg" height="34" alt="See Commit City at dusk"></picture></a> <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/night.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-night.85cbf61604.svg"><img src="assets/light/light-night.2ccc04edca.svg" height="34" alt="See Commit City at night"></picture></a></p>
@@ -21,7 +21,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.59f95d39a8.svg"><img src="assets/light/ticker.e74b660422.svg" width="100%" alt="$VYK ₹77.10 +2.66%. market closed. Closing bell: $VYK ₹77.10 ▲ +2.66%, fair value ₹85.15"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.0b10924d16.svg"><img src="assets/light/quote.529902be10.svg" width="100%" alt="$VYK at ₹77.10, +2.66% at last close, market closed. Fair value from commits: ₹85.15. Circuit band ₹67.60 to ₹82.60."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.53ae7cbe11.svg"><img src="assets/light/quote.6897ae2d0b.svg" width="100%" alt="$VYK at ₹77.10, +2.66% at last close, market closed. Fair value from commits: ₹85.15. Circuit band ₹67.60 to ₹82.60."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/chart.1bd9bb89f6.svg"><img src="assets/light/chart.31f298074d.svg" width="100%" alt="Daily candlestick chart of $VYK over 80 sessions from 17 Aug, with the fair value implied by commit activity. Last price 77.10."></picture></p>
 
@@ -32,7 +32,7 @@
 
 <p align="center"><sub>Buttons open a pre-filled issue. Hit <b>Create</b> to place your order.</sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.4b75301e6c.svg"><img src="assets/light/book.611b0c1435.svg" width="100%" alt="No shareholders yet. Market is closed. New orders go through at 09:15 IST on Wed 09 Dec."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.d9c1026b3d.svg"><img src="assets/light/book.91ab86ae05.svg" width="100%" alt="No shareholders yet. Market is closed. New orders go through at 09:15 IST on Thu 10 Dec."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.add09d2061.svg"><img src="assets/light/fundamentals.c7e48bad33.svg" width="100%" alt="Fundamentals from GitHub: 19 contributions in 30 days, 290 in a year, 0-day streak, 23 public repos, 0 stars, 3 followers, 4 merged PRs. Top languages: HTML, TypeScript, C++."></picture></p>
 
@@ -47,7 +47,7 @@
 <p>There's no server behind this. A GitHub Action runs at the open, at the close and whenever someone places an order, then redraws these images. Every trade is in <a href="data/market.json">data/market.json</a>.</p>
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.cf589e0ed6.svg"><img src="assets/light/footer.9971d779c5.svg" width="100%" alt="Just a game with fake money. Last updated 08 Dec 2026, 16:12 IST."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.7c7ee869e4.svg"><img src="assets/light/footer.952cf57596.svg" width="100%" alt="Just a game with fake money. Last updated 09 Dec 2026, 16:26 IST."></picture></p>
 
 
 
