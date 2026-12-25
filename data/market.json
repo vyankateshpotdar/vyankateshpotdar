@@ -1,20 +1,22 @@
 {
   "version": 1,
   "listedOn": "2026-11-02",
-  "price": 7925,
+  "price": 7790,
   "prevClose": 7925,
   "ath": 10000,
   "session": {
     "date": "2026-12-25",
-    "status": "open",
+    "status": "closed",
     "o": 7925,
     "h": 7925,
-    "l": 7925,
+    "l": 7790,
     "v": 0,
     "trades": 0,
-    "flags": []
+    "flags": [],
+    "c": 7790,
+    "fv": 7245
   },
-  "nextOpen": null,
+  "nextOpen": "2026-12-28",
   "candles": [
     {
       "d": "2026-07-27",
@@ -1039,12 +1041,25 @@
       "c": 7925,
       "v": 0,
       "fv": 7415
+    },
+    {
+      "d": "2026-12-25",
+      "o": 7925,
+      "h": 7925,
+      "l": 7790,
+      "c": 7790,
+      "v": 0,
+      "fv": 7245
     }
   ],
   "holders": {},
   "amo": [],
   "tape": [],
   "news": [
+    {
+      "t": "2026-12-25T11:05:26.207Z",
+      "text": "Closing bell: $VYK ₹77.90 ▼ -1.70%, fair value ₹72.45"
+    },
     {
       "t": "2026-12-24T10:55:13.835Z",
       "text": "Closing bell: $VYK ₹79.25 ▼ -1.55%, fair value ₹74.15"
@@ -1088,10 +1103,6 @@
     {
       "t": "2026-12-10T14:09:30.227Z",
       "text": "Closing bell: $VYK ₹78.70 ▲ +2.08%, fair value ₹85.15"
-    },
-    {
-      "t": "2026-12-07T10:28:14.069Z",
-      "text": "Closing bell: $VYK ₹77.10 ▲ +2.66%, fair value ₹85.15"
     }
   ],
   "processed": [
@@ -1103,5 +1114,5 @@
     "source": "graphql",
     "perShare": 0
   },
-  "updatedAt": "2026-12-25T05:38:05.016Z"
+  "updatedAt": "2026-12-25T11:05:26.207Z"
 }
