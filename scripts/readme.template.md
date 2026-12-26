@@ -33,57 +33,6 @@ I'm a Computer Science & Engineering undergraduate at **MIT-ADT University, Pune
 
 ---
 
-### Selected Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Price Tracker & Alert Bot**  
-<sub>May 2026 – Present</sub>
-
-Automated price-monitoring pipeline across Amazon, Flipkart, Ajio, Myntra, and Meesho with threshold-based notifications.
-
-`TypeScript` · `Node.js` · `Prisma` · `PostgreSQL` · `node-cron`
-
-</td>
-<td width="50%" valign="top">
-
-**Discord Bump Reminder Bot**  
-<sub>Aug 2025 – Present</sub>
-
-Schedules and tracks 2-hour server bump intervals with on-demand countdowns via `!nextbump`.
-
-`Python` · `discord.py` · `AsyncIO`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Real-Time BTC Price Alert Bot**  
-<sub>Aug 2025 – Dec 2025</sub>
-
-Streams live market data and dispatches Telegram alerts whenever Bitcoin moves by ±$500.
-
-`Python` · `FastAPI` · `Uvicorn` · `Binance API`
-
-</td>
-<td width="50%" valign="top">
-
-**Square Focus Chess Club**  
-<sub>Founder & Community Manager · 2020 – Present</sub>
-
-Built and scaled an active chess community spanning Discord, Instagram, and YouTube.
-
-`Community` · `Operations` · `Content Strategy`
-
-</td>
-</tr>
-</table>
-
----
-
 ### Technical Stack
 
 | Category | Technologies |
