@@ -71,7 +71,7 @@ I'm a Computer Science & Engineering undergraduate at **MIT-ADT University, Pune
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/city.f8d46e3509.svg"><img src="assets/light/city.dde85331ef.svg" width="100%" alt="Commit City: a Bengaluru that grows with my GitHub contributions, 440 so far since 2023. It has 9 buildings, one for each of my public repos (BITCOIN-500, CPP-LAB-SEM-II, Room_Sensor, landingpage-web, Kaustubh-Borate-Portfolio and 4 more). Commit Soudha, the town hall, starts going up at 800 contributions. The Commit Metro train runs through it with my last 53 weeks, one coach per week and one window per day, lit for days I committed, and stops at Commit Street, where $VYK trades at ₹77.90. It's night in Bengaluru."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/city.e02961acb7.svg"><img src="assets/light/city.2430d35c7f.svg" width="100%" alt="Commit City: a Bengaluru that grows with my GitHub contributions, 440 so far since 2023. It has 9 buildings, one for each of my public repos (BITCOIN-500, CPP-LAB-SEM-II, Room_Sensor, landingpage-web, Kaustubh-Borate-Portfolio and 4 more). Commit Soudha, the town hall, starts going up at 800 contributions. The Commit Metro train runs through it with my last 53 weeks, one coach per week and one window per day, lit for days I committed, and stops at Commit Street, where $VYK trades at ₹77.90. It's day in Bengaluru."></picture></p>
 
 <p align="center"><sub>The sky follows the time in Bengaluru. Pick a time of day to see the city then.</sub><br>
 <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/dawn.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-dawn.c0781e5e99.svg"><img src="assets/light/light-dawn.6c489f0a15.svg" height="34" alt="See Commit City at dawn"></picture></a> <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/day.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-day.76f0d9d739.svg"><img src="assets/light/light-day.ba0bb15de2.svg" height="34" alt="See Commit City at day"></picture></a> <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/dusk.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-dusk.b32a862c01.svg"><img src="assets/light/light-dusk.1ed723678d.svg" height="34" alt="See Commit City at dusk"></picture></a> <a href="https://github.com/vyankateshpotdar/vyankateshpotdar/blob/HEAD/views/night.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-night.85cbf61604.svg"><img src="assets/light/light-night.2ccc04edca.svg" height="34" alt="See Commit City at night"></picture></a></p>
@@ -98,9 +98,9 @@ I'm a Computer Science & Engineering undergraduate at **MIT-ADT University, Pune
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sign.7bbc92792e.svg"><img src="assets/light/sign.6c69be064b.svg" width="100%" alt="COMMIT STREET, in golden lights"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.7544cf3871.svg"><img src="assets/light/ticker.9e6f3dab86.svg" width="100%" alt="$VYK ₹77.90 -1.70%. market closed. Closing bell: $VYK ₹77.90 ▼ -1.70%, fair value ₹72.45"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.93b0c478d1.svg"><img src="assets/light/ticker.18d8ead720.svg" width="100%" alt="$VYK ₹77.90 -1.70%. market closed. Closing bell: $VYK ₹77.90 ▼ -1.70%, fair value ₹72.45"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.49d47d8dce.svg"><img src="assets/light/quote.85826f0746.svg" width="100%" alt="$VYK at ₹77.90, -1.70% at last close, market closed. Fair value from commits: ₹79.05. Circuit band ₹71.35 to ₹87.15."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.be53f044ed.svg"><img src="assets/light/quote.e5a826ad84.svg" width="100%" alt="$VYK at ₹77.90, -1.70% at last close, market closed. Fair value from commits: ₹80.60. Circuit band ₹71.35 to ₹87.15."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/chart.dfd69c79b1.svg"><img src="assets/light/chart.137c99e75c.svg" width="100%" alt="Daily candlestick chart of $VYK over 80 sessions from 02 Sep, with the fair value implied by commit activity. Last price 77.90."></picture></p>
 
@@ -113,7 +113,7 @@ I'm a Computer Science & Engineering undergraduate at **MIT-ADT University, Pune
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.fd272a4605.svg"><img src="assets/light/book.c5c1745324.svg" width="100%" alt="No shareholders yet. Market is closed. New orders go through at 09:15 IST on Mon 28 Dec."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.632e3e08d5.svg"><img src="assets/light/fundamentals.b8561fee5c.svg" width="100%" alt="Fundamentals from GitHub: 15 contributions in 30 days, 296 in a year, 2-day streak, 27 public repos, 0 stars, 3 followers, 4 merged PRs. Top languages: HTML, TypeScript, C++."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.eacabd6bc1.svg"><img src="assets/light/fundamentals.0d20bc70b5.svg" width="100%" alt="Fundamentals from GitHub: 16 contributions in 30 days, 292 in a year, 3-day streak, 27 public repos, 0 stars, 3 followers, 4 merged PRs. Top languages: HTML, TypeScript, C++."></picture></p>
 
 <details>
 <summary>How Commit Street works</summary>
