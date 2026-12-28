@@ -113,7 +113,7 @@ I'm a Computer Science & Engineering undergraduate at **MIT-ADT University, Pune
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.b5191f7946.svg"><img src="assets/light/book.9a271835a2.svg" width="100%" alt="No shareholders yet. Market is closed. New orders go through at 09:15 IST on Tue 29 Dec."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.e3953a348f.svg"><img src="assets/light/fundamentals.5a91f83be5.svg" width="100%" alt="Fundamentals from GitHub: 18 contributions in 30 days, 294 in a year, 4-day streak, 28 public repos, 0 stars, 3 followers, 4 merged PRs. Top languages: HTML, TypeScript, C++."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.6ff65419fc.svg"><img src="assets/light/fundamentals.4e014ecc7b.svg" width="100%" alt="Fundamentals from GitHub: 18 contributions in 30 days, 294 in a year, 4-day streak, 28 public repos, 0 stars, 3 followers, 4 merged PRs. Top languages: HTML, TypeScript, C++."></picture></p>
 
 <details>
 <summary>How Commit Street works</summary>
