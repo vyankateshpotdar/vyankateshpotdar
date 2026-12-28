@@ -1504,22 +1504,26 @@
     {
       "d": "2026-12-27",
       "c": 1
+    },
+    {
+      "d": "2026-12-28",
+      "c": 0
     }
   ],
   "stations": [
-    {
-      "name": "yt-dlp-web",
-      "color": "#3572A5",
-      "stars": 0,
-      "commits": 4,
-      "week": "2025-12-21"
-    },
     {
       "name": "BITCOIN-500",
       "color": "#3572A5",
       "stars": 0,
       "commits": 63,
       "week": "2026-02-08"
+    },
+    {
+      "name": "Smoke-Detection-for-Dump-Yard",
+      "color": "#f34b7d",
+      "stars": 0,
+      "commits": 4,
+      "week": "2026-04-05"
     },
     {
       "name": "CPP-LAB-SEM-II",
@@ -1787,7 +1791,7 @@
       "pushed": "2025-12-24",
       "created": "2025-12-24",
       "size": 9,
-      "commits": 4
+      "commits": 0
     }
   ],
   "prs": [
@@ -1802,5 +1806,5 @@
       "merged": "2026-02-20"
     }
   ],
-  "fetchedAt": "2026-12-27T05:22:37.500Z"
+  "fetchedAt": "2026-12-28T05:52:27.350Z"
 }
