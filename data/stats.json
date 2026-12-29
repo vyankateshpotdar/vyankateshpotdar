@@ -11,7 +11,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2257979
+      "size": 2258165
     },
     {
       "name": "TypeScript",
@@ -1511,7 +1511,7 @@
     },
     {
       "d": "2026-12-29",
-      "c": 4
+      "c": 7
     }
   ],
   "stations": [
@@ -1520,13 +1520,6 @@
       "color": "#3572A5",
       "stars": 0,
       "commits": 63,
-      "week": "2026-02-08"
-    },
-    {
-      "name": "telegram-reel-automation",
-      "color": "#3572A5",
-      "stars": 0,
-      "commits": 4,
       "week": "2026-02-08"
     },
     {
@@ -1556,10 +1549,17 @@
       "stars": 0,
       "commits": 5,
       "week": "2026-11-29"
+    },
+    {
+      "name": "CAMP-STYLE-BURGER",
+      "color": "#663399",
+      "stars": 0,
+      "commits": 5,
+      "week": "2026-12-27"
     }
   ],
   "lifetime": {
-    "total": 446,
+    "total": 449,
     "since": 2023
   },
   "repoList": [
@@ -1612,10 +1612,10 @@
       "name": "CAMP-STYLE-BURGER",
       "color": "#663399",
       "stars": 0,
-      "pushed": "2026-12-28",
+      "pushed": "2026-12-29",
       "created": "2026-12-28",
-      "size": 1666,
-      "commits": 3
+      "size": 1674,
+      "commits": 5
     },
     {
       "name": "CPP-LAB-SEM-II",
@@ -1819,5 +1819,5 @@
       "merged": "2026-02-20"
     }
   ],
-  "fetchedAt": "2026-12-29T06:51:44.203Z"
+  "fetchedAt": "2026-12-29T17:44:44.810Z"
 }
